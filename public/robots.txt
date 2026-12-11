@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rumah-belajar-dh.vercel.app/sitemap.xml
