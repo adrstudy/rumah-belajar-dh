@@ -9,6 +9,9 @@ const NAV_LINKS = [
   { label: 'Kontak', href: '#kontak' },
 ]
 
+// Biru lebih gelap khusus untuk teks di atas latar terang (rasio kontras >= 4.5:1)
+const BLUE_TEXT = '#1565C0'
+
 function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -40,6 +43,8 @@ function Navbar() {
             <img
               src="/rumah-belajar-dh-logo.png"
               alt="Logo Rumah Belajar DH"
+              width={44}
+              height={44}
               style={{ width: 44, height: 44, borderRadius: 10, objectFit: 'cover', flexShrink: 0 }}
             />
             <span style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 700, fontSize: 17, color: '#fff', lineHeight: 1.2 }}>
@@ -104,13 +109,21 @@ function Navbar() {
 
           {/* Mobile Hamburger */}
           <button
+            type="button"
             className="show-mobile"
+            aria-label={menuOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi'}
+            aria-expanded={menuOpen}
+            aria-controls="nav-menu-mobile"
             onClick={() => setMenuOpen(!menuOpen)}
             style={{
               background: 'none',
               border: 'none',
               cursor: 'pointer',
-              padding: 8,
+              padding: 10,
+              minWidth: 44,
+              minHeight: 44,
+              alignItems: 'center',
+              justifyContent: 'center',
               display: 'none',
             }}
           >
@@ -122,7 +135,7 @@ function Navbar() {
 
         {/* Mobile Menu */}
         {menuOpen && (
-          <div style={{
+          <div id="nav-menu-mobile" style={{
             borderTop: '1px solid rgba(255,255,255,0.1)',
             paddingBottom: 16,
             display: 'flex',
@@ -170,7 +183,7 @@ function Navbar() {
       </div>
 
       <style>{`
-        @media (max-width: 768px) {
+        @media (max-width: 1024px) {
           .hidden-mobile { display: none !important; }
           .show-mobile { display: flex !important; flex-direction: column; }
         }
@@ -457,14 +470,14 @@ function AboutSection() {
                 }}>DH</span>
               </div>
 
-              <h3 style={{
+              <h2 style={{
                 fontFamily: "'Plus Jakarta Sans', sans-serif",
                 fontWeight: 800,
                 fontSize: 22,
                 color: '#172B4D',
                 marginBottom: 4,
-              }}>Dedi Herdiawan</h3>
-              <p style={{ color: '#2F80ED', fontWeight: 600, fontSize: 14, marginBottom: 20 }}>
+              }}>Dedi Herdiawan</h2>
+              <p style={{ color: BLUE_TEXT, fontWeight: 600, fontSize: 14, marginBottom: 20 }}>
                 Tutor & Pendiri Rumah Belajar DH
               </p>
 
@@ -524,7 +537,7 @@ function AboutSection() {
               padding: '6px 16px',
               marginBottom: 20,
             }}>
-              <span style={{ color: '#2F80ED', fontSize: 13, fontWeight: 600 }}>Tentang Kami</span>
+              <span style={{ color: BLUE_TEXT, fontSize: 13, fontWeight: 600 }}>Tentang Kami</span>
             </div>
 
             <h2 style={{
@@ -635,7 +648,7 @@ function SubjectsSection() {
             padding: '6px 16px',
             marginBottom: 16,
           }}>
-            <span style={{ color: '#2F80ED', fontSize: 13, fontWeight: 600 }}>Mata Pelajaran</span>
+            <span style={{ color: BLUE_TEXT, fontSize: 13, fontWeight: 600 }}>Mata Pelajaran</span>
           </div>
           <h2 style={{
             fontFamily: "'Plus Jakarta Sans', sans-serif",
@@ -923,7 +936,7 @@ function LocationSection() {
               padding: '6px 16px',
               marginBottom: 20,
             }}>
-              <span style={{ color: '#2F80ED', fontSize: 13, fontWeight: 600 }}>Lokasi</span>
+              <span style={{ color: BLUE_TEXT, fontSize: 13, fontWeight: 600 }}>Lokasi</span>
             </div>
 
             <h2 style={{
@@ -1017,7 +1030,7 @@ function LocationSection() {
               href="https://share.google/2pWJOYG3ZMoYKp7HF"
               target="_blank"
               rel="noopener noreferrer"
-              style={{ display: 'block', padding: '16px 20px', color: '#2F80ED', fontFamily: "'Plus Jakarta Sans', sans-serif", fontSize: 14, fontWeight: 700, textDecoration: 'none', backgroundColor: '#fff' }}
+              style={{ display: 'block', padding: '16px 20px', color: BLUE_TEXT, fontFamily: "'Plus Jakarta Sans', sans-serif", fontSize: 14, fontWeight: 700, textDecoration: 'none', backgroundColor: '#fff' }}
             >
               Buka lokasi di Google Maps
             </a>
@@ -1098,7 +1111,7 @@ function CtaSection() {
               display: 'inline-flex',
               alignItems: 'center',
               gap: 12,
-              backgroundColor: '#25D366',
+              backgroundColor: '#0F7A40',
               color: '#fff',
               padding: '16px 40px',
               borderRadius: 14,
@@ -1107,17 +1120,17 @@ function CtaSection() {
               fontSize: 17,
               textDecoration: 'none',
               transition: 'all 0.2s',
-              boxShadow: '0 4px 20px rgba(37,211,102,0.3)',
+              boxShadow: '0 4px 20px rgba(15,122,64,0.35)',
             }}
             onMouseEnter={e => {
-              (e.currentTarget as HTMLElement).style.backgroundColor = '#1fb958'
+              (e.currentTarget as HTMLElement).style.backgroundColor = '#0B6B37'
               ;(e.currentTarget as HTMLElement).style.transform = 'translateY(-2px)'
-              ;(e.currentTarget as HTMLElement).style.boxShadow = '0 8px 28px rgba(37,211,102,0.4)'
+              ;(e.currentTarget as HTMLElement).style.boxShadow = '0 8px 28px rgba(15,122,64,0.45)'
             }}
             onMouseLeave={e => {
-              (e.currentTarget as HTMLElement).style.backgroundColor = '#25D366'
+              (e.currentTarget as HTMLElement).style.backgroundColor = '#0F7A40'
               ;(e.currentTarget as HTMLElement).style.transform = 'translateY(0)'
-              ;(e.currentTarget as HTMLElement).style.boxShadow = '0 4px 20px rgba(37,211,102,0.3)'
+              ;(e.currentTarget as HTMLElement).style.boxShadow = '0 4px 20px rgba(15,122,64,0.35)'
             }}
           >
             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
@@ -1174,7 +1187,7 @@ function Footer() {
                 Rumah Belajar DH
               </span>
             </div>
-            <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 13, lineHeight: 1.6 }}>
+            <p style={{ color: 'rgba(255,255,255,0.55)', fontSize: 13, lineHeight: 1.6 }}>
               Les Privat Matematika • Fisika • Kimia<br />
               SMA Kelas 10–12
             </p>
@@ -1186,13 +1199,13 @@ function Footer() {
                 key={link.href}
                 href={link.href}
                 style={{
-                  color: 'rgba(255,255,255,0.45)',
+                  color: 'rgba(255,255,255,0.55)',
                   textDecoration: 'none',
                   fontSize: 13,
                   transition: 'color 0.2s',
                 }}
                 onMouseEnter={e => (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,0.9)'}
-                onMouseLeave={e => (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,0.45)'}
+                onMouseLeave={e => (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,0.55)'}
               >
                 {link.label}
               </a>
@@ -1204,7 +1217,7 @@ function Footer() {
           marginTop: 36,
           paddingTop: 24,
           borderTop: '1px solid rgba(255,255,255,0.06)',
-          color: 'rgba(255,255,255,0.3)',
+          color: 'rgba(255,255,255,0.55)',
           fontSize: 12,
           textAlign: 'center',
         }}>
@@ -1219,12 +1232,14 @@ export default function App() {
   return (
     <div style={{ fontFamily: "'Poppins', sans-serif" }}>
       <Navbar />
-      <HeroSection />
-      <AboutSection />
-      <SubjectsSection />
-      <SystemSection />
-      <LocationSection />
-      <CtaSection />
+      <main>
+        <HeroSection />
+        <AboutSection />
+        <SubjectsSection />
+        <SystemSection />
+        <LocationSection />
+        <CtaSection />
+      </main>
       <Footer />
     </div>
   )
