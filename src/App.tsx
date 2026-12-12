@@ -292,7 +292,7 @@ function HeroSection() {
           }}>
             <div style={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#F2C94C' }} />
             <span style={{ color: '#F2C94C', fontSize: 13, fontWeight: 600, letterSpacing: '0.04em' }}>
-              Les Privat MIPA · SMA Kelas 10–12
+              Les Privat SMA Cirebon · Kelas 10–12
             </span>
           </div>
 
@@ -317,7 +317,7 @@ function HeroSection() {
             marginBottom: 40,
             maxWidth: 520,
           }}>
-            Les privat Matematika, Fisika, dan Kimia untuk SMA kelas 10–12 dengan pengalaman mengajar selama 30 tahun.
+            Les privat SMA di Cirebon untuk Matematika, Fisika, dan Kimia kelas 10–12, dengan pengalaman mengajar 30 tahun.
           </p>
 
           {/* Highlights */}
@@ -592,7 +592,7 @@ const SUBJECTS = [
     color: '#2F80ED',
     bg: 'rgba(47,128,237,0.08)',
     topics: ['Aljabar & Fungsi', 'Trigonometri', 'Kalkulus', 'Statistika'],
-    desc: 'Kuasai fondasi matematika yang wajib dikuasai seluruh siswa SMA.',
+    desc: 'Les Matematika SMA untuk memperkuat fondasi yang dibutuhkan seluruh siswa.',
   },
   {
     title: 'Matematika Terapan',
@@ -616,7 +616,7 @@ const SUBJECTS = [
     color: '#0ea5e9',
     bg: 'rgba(14,165,233,0.08)',
     topics: ['Mekanika', 'Termodinamika', 'Elektromagnetisme', 'Gelombang & Optik'],
-    desc: 'Fisika dari konsep dasar hingga soal-soal tingkat lanjut.',
+    desc: 'Les Fisika SMA dari konsep dasar hingga soal-soal tingkat lanjut.',
   },
   {
     title: 'Kimia',
@@ -628,7 +628,7 @@ const SUBJECTS = [
     color: '#10b981',
     bg: 'rgba(16,185,129,0.08)',
     topics: ['Stoikiometri', 'Kimia Organik', 'Termokimia', 'Larutan & pH'],
-    desc: 'Kimia SMA dari struktur atom hingga reaksi organik.',
+    desc: 'Les Kimia SMA dari struktur atom hingga reaksi organik.',
   },
 ]
 
@@ -658,10 +658,10 @@ function SubjectsSection() {
             marginBottom: 14,
             letterSpacing: '-0.02em',
           }}>
-            Pelajaran untuk Kelas 10–12
+            Les Matematika, Fisika, dan Kimia SMA
           </h2>
           <p style={{ color: '#64748B', fontSize: 16, maxWidth: 480, margin: '0 auto' }}>
-            Fokus pada materi pembelajaran sekolah.
+            Materi les disesuaikan dengan pembelajaran di sekolah.
           </p>
         </div>
 
@@ -949,7 +949,7 @@ function LocationSection() {
               letterSpacing: '-0.02em',
             }}>
               Lokasi<br />
-              <span style={{ color: '#2F80ED' }}>Rumah Belajar DH</span>
+              <span style={{ color: '#2F80ED' }}>Les Privat Sumber, Cirebon</span>
             </h2>
 
             <p style={{ color: '#475569', fontSize: 16, lineHeight: 1.75, marginBottom: 32 }}>
@@ -980,7 +980,7 @@ function LocationSection() {
                   <p style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 700, color: '#172B4D', fontSize: 15, marginBottom: 2 }}>
                     Perumahan Puri Sartika
                   </p>
-                  <p style={{ color: '#64748B', fontSize: 14 }}>Sumber, Jawa Barat</p>
+                  <p style={{ color: '#64748B', fontSize: 14 }}>Sumber, Kabupaten Cirebon, Jawa Barat</p>
                 </div>
               </div>
 
